@@ -44,7 +44,9 @@ At the approved FICO cutoff of 670, 128 Gen Z customers qualify for a pre-approv
 **What I did:** Rebranded a public IMDb movie dashboard, then built a brief for Priya Natarajan, Editorial Director for IMDb Originals: should IMDb fund a recurring series on non-English-language movies, and which languages should it feature first?
 
 My recommendation is to fund the series, leading with Malayalam and Telugu. Non-English movies rate higher on average but fewer reach 10,000 votes, and since 2020 both languages have been growing in titles above that mark. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/IMDbBrandStandardsApplication2000-2022/DataMoviesIMDBDashboard)
+
 **If I did it again:** I would label each year's title counts from 2020 onward directly on the chart, so viewers can see the growth my header describes.
+
 **AI use:** Claude helped me question design choices, write Tableau calculated fields, and refine chart titles and the design justification (November 24, 2026).
 
 ---
