@@ -34,10 +34,11 @@ I'm a Master's student in Business Analytics at the University of Arizona, with 
 ## More Work
 
 ### Card Growth Analysis: Wildcat Rewards Offer 
-- **Question:** Which customer group should be the target of the first pre-approval pilot mailing?
-At the approved FICO cutoff of 670, 128 Gen Z customers qualify for a pre-approved Wildcat Rewards offer, or 26.45% of all eligible customers. This makes Gen Z the strongest group for the initial pilot mailing.
-- **Link:** [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardGrowthAnalysisWildcatRewardsOffer_17930827900370/ExploratoryDashboard)
-- **If I did it again:** I would try different chart types to find a more distinctive way to show eligibility across generations.
+**Question:** Which customer group should be the target of the first pre-approval pilot mailing?
+
+At the approved FICO cutoff of 670, 128 Gen Z customers qualify for a pre-approved Wildcat Rewards offer, or 26.45% of all eligible customers. This makes Gen Z the strongest group for the initial pilot mailing.[View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardGrowthAnalysisWildcatRewardsOffer_17930827900370/ExploratoryDashboard)
+
+**If I did it again:** I would try different chart types to find a more distinctive way to show eligibility across generations.
 
 ### Brand Standard Application in Tableau 
 - **What I did:** Rebranded a public IMDb movie dashboard, then built a brief for Priya Natarajan, Editorial Director for IMDb Originals: should IMDb fund a recurring series on non-English-language movies, and which languages should it feature first?
