@@ -72,12 +72,14 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 ### Adobe Express
 
 **Data Storytelling with Adobe Express** · completed 11/3/2026
+
 Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions. Reduce Inside Sales' cost to serve, the one policy change that addresses the tier's $16.8K net loss.
 - **Links:** [Work sample (PDF)](https://github.com/sanjanashahreen22/mis561-portfolio/blob/main/adobe/Data%20Storytelling%20Work%20Sample.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:c7a73f84-0df4-5426-9890-387387c399a4?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 - **Design choice:** Three charts in sequence (tier net contribution, discount bars, account scatter), because Marcus has to choose one of three policy levers and each chart rules one in or out. I removed the Tableau chart titles and the annotation paragraph, because the page and step headlines already carried the message.
 - **AI use:** The brand logo was created with Claude Sonnet 5.5 (Anthropic, 2026) in response to the prompt "generate a logo for heron analytics, and pick out the hex codes of the colors in the logo for brand colors" (November 3, 2026).
 
 **Product Pitch with Generative AI in Adobe Express** · completed 11/16/2026
+
 Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions. Approve a six-week first phase to take Inside Sales to break-even.
 - **Links:** [Pitch deck (PDF)](https://github.com/sanjanashahreen22/mis561-portfolio/blob/main/adobe/shahreen-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:26385dba-2a2b-5fc5-8da7-1e0554896694?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 - **Toughest objection:** "What does success look like, and what does the pilot risk?"
