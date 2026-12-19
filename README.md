@@ -55,7 +55,7 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 
 **Tools I learned:** The basics of Power BI, including the Power Query Editor, table relationships, filters, and interactions.
 
-**How I would use it in data visualization:** In Tableau, I had to build my dashboard's interactivity by hand: a filter action so selecting a service tier updated every view, filter cards applied to each worksheet, and a context filter so the Top N filter ran first. Power BI cross-filters visuals on the same page by default, with no setup. For an interactive dashboard a sales leader will explore alone, I would choose Power BI, because every manual link is a place where a filter can silently miss a worksheet. I would still choose Tableau for a single explanatory chart where I need full control over the design.
+**How I would use it in data visualization:** For an interactive dashboard a sales leader will explore alone, I would choose Power BI. In Tableau, I had to build my dashboard's interactivity by hand: a filter action so selecting a service tier updated every view, filter cards applied to each worksheet, and a context filter so the Top N filter ran first. Every manual link is a place where a filter can silently miss a worksheet, but Power BI cross-filters visuals on the same page by default, with no setup. However, I would still choose Tableau for a single explanatory chart where I need full control over the design.
 
 **Introduction to DAX in Power BI** · completed 10/6 · [Tableau story](https://public.tableau.com/app/profile/sanjana.shahreen/viz/PowerBITrainingCertifications_17907403271130/PowerBIStory)
 - In Excel, I calculated margin as a column: each order line's profit divided by its revenue.
