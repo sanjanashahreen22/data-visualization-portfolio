@@ -3,9 +3,9 @@ Portfoilo of projects from my data visualization course. This will include the c
 
 ## About Me
 
-I'm a Master's student in Business Analytics at the University of Arizona. I turn data into clear recommendations that help people make decisions, using Excel, Tableau, and Power BI.
+I'm a Master's student in Business Analytics at the University of Arizona, with professional interests in healthcare, soccer, fashion and entertainment. I'm building experience in data storytelling and turning analysis into clear recommendations that help people make the right decisions using Excel, Tableau, and Power BI.
 
-[LinkedIn](YOUR-LINKEDIN-URL) · [Tableau Public](https://public.tableau.com/app/profile/sanjana.shahreen)
+[LinkedIn](https://www.linkedin.com/in/sanjana-shahreen22/) · [Tableau Public](https://public.tableau.com/app/profile/sanjana.shahreen/vizzes)
 
 ---
 
