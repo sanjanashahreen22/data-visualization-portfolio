@@ -14,7 +14,7 @@ I'm a Master's student in Business Analytics at the University of Arizona, with 
 ### Initial E-Commerce Profitability Analysis
 **Question:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery?
 
-My recommendation is Tables, which generates $200K in revenue at a negative profit margin. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3) If I did it again, I would add navigation buttons and place the logo on every page for consistency, as I did in my later projects.
+- **Recommendation:** Tables, which generates $200K in revenue at a negative profit margin. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3) If I did it again, I would add navigation buttons and place the logo on every page for consistency, as I did in my later projects.
 
 
 ### Account Profitability and Service Tier Analysis
