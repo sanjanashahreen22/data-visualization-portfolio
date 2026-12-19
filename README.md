@@ -74,7 +74,7 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 
 ### Adobe Express
 
-**Data Storytelling with Adobe Express** · completed [confirm date]
+**Data Storytelling with Adobe Express** · completed 11/3/2026
 - **Work sample for:** Marcus Reyes, VP of Sales at Southwest Office Solutions. Reduce Inside Sales' cost to serve, the one policy change that addresses the tier's $16.8K net loss.
 - **Links:** [Work sample (PDF)](https://github.com/sanjanashahreen22/mis561-portfolio/blob/main/adobe/Data%20Storytelling%20Work%20Sample.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:c7a73f84-0df4-5426-9890-387387c399a4?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 - **Design choice:** Three charts in sequence (tier net contribution, discount bars, account scatter), because Marcus has to choose one of three policy levers and each chart rules one in or out. I removed the Tableau chart titles and the annotation paragraph, because the page and step headlines already carried the message.
@@ -88,7 +88,7 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 - **AI use:** Claude Sonnet 5.5 (Anthropic, 2026) sharpened the talking headers and tested the pitch's design logic.
 
 ### AI Fluency
-**AI Fluency: Framework and Foundations (Anthropic)** · completed [add date]. The certificate is in the [ai](ai) folder.
+**AI Fluency: Framework and Foundations (Anthropic)** · completed 8/4/2026. The certificate is in the [ai](ai) folder.
 
 ---
 
