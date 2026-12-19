@@ -91,14 +91,14 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 
 ## How I Use AI
 
-I use AI as a collaborator and thinking partner, following the four D's of the AI Fluency framework. It speeds up the tedious parts of my work, while the reasoning, recommendations, and final design decisions stay mine.
+I use AI as a collaborator and thinking partner, following the four D's of Anthropic's AI Fluency framework. It speeds up the tedious parts of my work, while the reasoning, recommendations, and final design decisions stay mine.
 
-**Delegation:** I hand off well-defined technical work, such as writing and debugging Tableau calculated fields for focus color and selective labels. I keep the judgment calls, such as the recommendation, the chart choice, and which feedback to act on.
+- **Delegation:** I hand off well-defined technical work, such as writing and debugging Tableau calculated fields for focus color and selective labels. I keep the judgment calls, such as the recommendation, the chart choice, and which feedback to act on.
 
-**Description:** In data analysis and visualization, I give AI the context it needs: who the decision maker is, what decision they face, what framework to apply, and what constraints to respect, such as not changing my numbers. Specific prompts produce focused, usable feedback instead of generic advice.
+- **Description:** In data analysis and visualization, I give AI the context it needs: who the decision maker is, what decision they face, what framework to apply, and what constraints to respect, such as not changing my numbers. Specific prompts produce focused, usable feedback instead of generic advice.
 
-**Discernment:** I evaluate every AI suggestion against the purpose of the analysis and the needs of the decision maker. I adopt changes that make the work clearer and more consistent, and I reject those that don't fit what the dashboard or analysis is meant to do.
+- **Discernment:** I evaluate every AI suggestion against the purpose of the analysis and the needs of the decision maker. I adopt changes that make the work clearer and more consistent, and I reject those that don't fit what the dashboard or analysis is meant to do.
 
-**Diligence:** I check AI output against my data before using it, and I take responsibility for the final work. All conclusions and recommendations are my own, and each project discloses the tool, date, and use.
+- **Diligence:** I check AI output against my data before using it, and I take responsibility for the final work. All conclusions and recommendations are my own, and each project discloses the tool, date, and use.
 
 **Tools:** Claude (Anthropic) for dashboard critiques, Tableau calculated fields, and refining titles and design justifications.
