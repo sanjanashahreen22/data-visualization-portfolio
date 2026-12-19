@@ -25,7 +25,7 @@ My recommendation is to reassess service costs for Inside Sales, the highest-rev
 ### Card Portfolio Review: Contactless Readiness
 **Question:** Which non-contactless cards belong in a single early-replacement batch, and what will it cost?
 
-My recommendation is to replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard) If I did it again, I would add navigation buttons and place the logo on every page for consistency, as I did in my later projects.
+My recommendation is to replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard) I would use calculated fields to color the replacement batch by card type, separating credit from debit.
 
 ---
 
@@ -55,20 +55,19 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 
 - **Tools I learned:** The basics of Power BI, including the Power Query Editor, table relationships, filters, and interactions.
 
-- **How I would use it in data visualization:** For an interactive dashboard a sales leader will explore alone, I would choose Power BI. In Tableau, I had to build my dashboard's interactivity by hand: a filter action so selecting a service tier updated every view, filter cards applied to each worksheet, and a context filter so the Top N filter ran first. Every manual link is a place where a filter can silently miss a worksheet, but Power BI cross-filters visuals on the same page by default, with no setup. However, I would still choose Tableau for a single explanatory chart where I need full control over the design.
+- **How I would use it:** For an interactive dashboard a sales leader will explore alone, I would choose Power BI. In Tableau, I had to build my dashboard's interactivity by hand: a filter action so selecting a service tier updated every view, filter cards applied to each worksheet, and a context filter so the Top N filter ran first. Every manual link is a place where a filter can silently miss a worksheet, but Power BI cross-filters visuals on the same page by default, with no setup. However, I would still choose Tableau for a single explanatory chart where I need full control over the design.
 
 **Introduction to DAX in Power BI** · completed 10/6 · [Tableau story](https://public.tableau.com/app/profile/sanjana.shahreen/viz/PowerBITrainingCertifications_17907403271130/PowerBIStory)
-- In Excel, I calculated margin as a column: each order line's profit divided by its revenue.
-- In Power BI, I would build it as a measure: `Margin % = DIVIDE(SUM(Profit), SUM(Revenue))`.
-- Averaging a 20% margin on a $5 line and a 10% margin on a $5,000 line gives 15%, but the true margin is about 10%. The measure sums profit and revenue before dividing, so it stays correct at every level.
-- This lets Marcus pick a year and drill into quarters himself, with the right margin each time.
+
+- **Tools I learned:** DAX functions, row vs. filter context, quick measures and calculated tables.
+
+- **How I would use it:** In Power BI, I would build margin as a measure, `Margin % = DIVIDE(SUM(Profit), SUM(Revenue))`, instead of the column I used in Excel, where I divided each order line's profit by its revenue. Averaging a 20% margin on a $5 line and a 10% margin on a $5,000 line gives 15%, but the true margin is about 10%. The measure sums profit and revenue before dividing, so it stays correct at every level. This lets Marcus pick a year and drill into quarters himself, with the right margin each time.
 
 **Data Visualization in Power BI** · completed 10/12 · [Tableau story](https://public.tableau.com/app/profile/sanjana.shahreen/viz/PowerBITrainingCertifications_17907403271130/PowerBIStory)
-- My Account Portfolio dashboard compared the three service tiers but could not show why Inside Sales loses money.
-- In Power BI, I would rebuild it with a treemap sized by revenue and colored by net contribution, so Marcus can drill from Inside Sales into the accounts driving the loss.
-- **Choosing the tool:** Excel for one-off cleaning and checks, Tableau for explanatory charts, and Power BI for recurring reports that others explore, since a measure defined once gives everyone the same figure.
-- **My gap:** I have written DAX on practice datasets but not against messy, real business questions.
-- **How I'd close it:** Write three measures a leader would ask for, such as year-over-year margin, and check each against Excel.
+
+- **What I learned:** Principles of effective data visualization in Power BI, including knowing the audience, choosing between dashboards and pixel-perfect reports, evoking an emotional response, reducing cognitive load, using color effectively, and decluttering a dashboard.
+
+- **How I would use it:** In Power BI, I would rebuild my Account Portfolio dashboard with a treemap sized by revenue and colored by net contribution, so Marcus can drill from Inside Sales into the accounts driving the loss. My Tableau version compared the three service tiers but could not show why Inside Sales loses money. I would use Excel for one-off cleaning and checks, Tableau for explanatory charts, and Power BI for recurring reports that others explore, since a measure defined once gives everyone the same figure. My gap is that I have written DAX on practice datasets but not against messy, real business questions. To close it, I would write three measures a leader would ask for, such as year-over-year margin, and check each against Excel.
 
 ### Adobe Express
 
