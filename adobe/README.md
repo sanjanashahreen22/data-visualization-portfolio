@@ -1,1 +1,1 @@
-A collection of Adobe Express projects displaying the skills learned in each Adobe Express training.
+A collection of Adobe Express projects displaying the skills learned in Adobe Express trainings.
