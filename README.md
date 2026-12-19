@@ -91,14 +91,14 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 
 ## How I Use AI
 
-I use AI as a collaborator and thinking partner, following the four D's of the AI Fluency framework. It speeds up the tedious parts of my work, but the reasoning, the recommendations, and the final design decisions stay mine.
+I use AI as a collaborator and thinking partner, following the four D's of the AI Fluency framework. It speeds up the tedious parts of my work, while the reasoning, recommendations, and final design decisions stay mine.
 
-**Delegation.** I decide what to hand off and what to keep. I delegate work such as writing and debugging Tableau calculated fields (focus-color logic, selective labels, and net contribution labels), while keeping the parts that need judgment: choosing the recommendation, deciding which chart answers the question, and deciding which feedback to act on.
+**Delegation:** I hand off well-defined technical work, such as writing and debugging Tableau calculated fields for focus color and selective labels. I keep the judgment calls, such as the recommendation, the chart choice, and which feedback to act on.
 
-**Description.** The quality of the output depends on the context I give. For dashboard reviews, I wrote a structured prompt that names the decision maker, the decision, and the Storytelling with Data framework (context, visual selection, clutter, focus, aesthetics and accessibility, and storytelling). It asks for five changes ranked by impact, with the reason for each, and a constraint to not change my numbers or invent data. That gave me a prioritized critique rather than generic advice.
+**Description:** In data analysis and visualization, I give AI the context it needs: who the decision maker is, what decision they face, what framework to apply, and what constraints to respect, such as not changing my numbers. Specific prompts produce focused, usable feedback instead of generic advice.
 
-**Discernment.** I treat every suggestion as something to evaluate, not accept. I accepted suggestions that made my figures and wording consistent across dashboards and justifications, because mismatched numbers weaken a recommendation. I rejected others when they conflicted with a dashboard's purpose. For example, I kept my exploratory dashboard's titles neutral and its view open, since it is meant to let the viewer explore the data, and I kept dollar amounts out of the Tables labels to avoid clutter. I record these accepted and rejected suggestions for each project.
+**Discernment:** I evaluate every AI suggestion against the purpose of the analysis and the needs of the decision maker. I adopt changes that make the work clearer and more consistent, and I reject those that don't fit what the dashboard or analysis is meant to do.
 
-**Diligence.** I check AI's output against my data before using it, including calculated fields and any figures it brings up, such as the $3,520 cost of the 440-card batch. Every conclusion and recommendation is mine, and I disclose the tool, the date, and what I used it for with each project above.
+**Diligence:** I check AI output against my data before using it, and I take responsibility for the final work. All conclusions and recommendations are my own, and each project discloses the tool, date, and use.
 
-**Tools:** Claude (Anthropic) for dashboard critiques, Tableau calculated fields, and refining action titles and design justifications. 
+**Tools:** Claude (Anthropic) for dashboard critiques, Tableau calculated fields, and refining titles and design justifications.
