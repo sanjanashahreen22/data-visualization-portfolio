@@ -12,22 +12,17 @@ I'm a Master's student in Business Analytics at the University of Arizona, with 
 ## Featured Work
 
 ### Initial E-Commerce Profitability Analysis
-- **Question:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery?
-- **Recommendation:** Tables, which generates $200K in revenue at a negative profit margin.
-- **Link:** [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3)
-- **If I did it again:** I would spend more time making the explanatory dashboard look polished.
+**Question:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery?
+
+My recommendation is Tables, which generates $200K in revenue at a negative profit margin. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3) If I did it again, I would spend more time making the explanatory dashboard look polished.
 
 ### Account Profitability and Service Tier Analysis
-- **Question:** Which service tier is hurting account profitability, and where should Southwest Office Solutions focus?
-- **Recommendation:** Reassess service costs for Inside Sales, the highest-revenue tier, which has a negative net contribution.
-- **Link:** [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/AccountProfitabilityandServiceTierAnalysis/AccountPortfolioDashboard)
-- **If I did it again:** I would spend more time making the colors cohesive across the dashboards.
+**Question:** Wh is hurting account profitability, and where should Southwest Office Solutions focus? 
+My recommendation is to reassess service costs for Inside Sales, the highest-revenue tier, which has a negative net contribution. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/AccountProfitabilityandServiceTierAnalysis/AccountPortfolioDashboard) If I did it again, I would spend more time making the colors cohesive across the dashboards.
 
 ### Card Portfolio Review: Contactless Readiness
-- **Question:** Which non-contactless cards belong in a single early-replacement batch, and what will it cost?
-- **Recommendation:** Replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520.
-- **Link:** [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard)
-- **If I did it again:** I would use calculated fields to color the replacement batch by card type, separating credit from debit.
+**Question:** Which non-contactless cards belong in a single early-replacement batch, and what will it cost?
+My recommendation is to replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard) If I did it again, I would use calculated fields to color the replacement batch by card type, separating credit from debit.
 
 ---
 
@@ -43,7 +38,7 @@ At the approved FICO cutoff of 670, 128 Gen Z customers qualify for a pre-approv
 
 My recommendation is to fund the series, leading with Malayalam and Telugu. Non-English movies rate higher on average but fewer reach 10,000 votes, and since 2020 both languages have been growing in titles above that mark. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/IMDbBrandStandardsApplication2000-2022/DataMoviesIMDBDashboard) If I did it again, I would label each year's title counts from 2020 onward directly on the chart, so viewers can see the growth my header describes.
 
-AI use:Claude helped me question design choices, write Tableau calculated fields, and refine chart titles and the design justification (November 24, 2026).
+AI use: Claude helped me question design choices, write Tableau calculated fields, and refine chart titles and the design justification (November 24, 2026).
 
 ---
 
@@ -96,7 +91,7 @@ Certificates are in the [power-bi](power-bi), [adobe](adobe), and [ai](ai) folde
 
 I use AI as a collaborator and thinking partner, following the four D's of the AI Fluency framework:
 
-- **Delegation:** I hand off time-consuming tasks, such as outlining, organizing, and grammar checks, and keep the reasoning for myself.
+- **Delegation:** I hand off Tableau calculated fields, feedback summaries, and text edits, and keep the recommendation and chart choices for myself.
 - **Description:** I give clear context in my prompts so AI can help me ask better questions about the data.
 - **Discernment:** I check whether its reasoning holds up and whether the output meets the requirements.
 - **Diligence:** I fact-check what it produces, and every final decision and recommendation is my own.
