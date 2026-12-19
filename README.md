@@ -14,18 +14,18 @@ I'm a Master's student in Business Analytics at the University of Arizona, with 
 ### Initial E-Commerce Profitability Analysis
 **Question:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery?
 
-My recommendation is Tables, which generates $200K in revenue at a negative profit margin. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3) If I did it again, I would add navigation buttons and place the logo on every page for consistency, as I did in my later projects.
+My recommendation is Tables, which generates $200K in revenue at a negative profit margin. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3) If I did it again, I would add navigation buttons and place the logo on every page for consistency, as I did in my later projects.
 
 
 ### Account Profitability and Service Tier Analysis
 **Question:** What is hurting account profitability across Southwest's 793 accounts, and what's one policy change Southwest can focus on? 
 
-My recommendation is to reassess service costs for Inside Sales, the highest-revenue tier, which has a negative net contribution. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/AccountProfitabilityandServiceTierAnalysis/AccountPortfolioDashboard) If I did it again, I would spend more time on deeper investigative analysis among the three levers (discounting, tier definition, and cost to serve) before deciding on one. 
+My recommendation is to reassess service costs for Inside Sales, the highest-revenue tier, which has a negative net contribution. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/AccountProfitabilityandServiceTierAnalysis/AccountPortfolioDashboard) If I did it again, I would spend more time on deeper investigative analysis among the three levers (discounting, tier definition, and cost to serve) before deciding on one. 
 
 ### Card Portfolio Review: Contactless Readiness
 **Question:** Which non-contactless cards belong in a single early-replacement batch, and what will it cost?
 
-My recommendation is to replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520. [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard) If I did it again, I would add navigation buttons and place the logo on every page for consistency, as I did in my later projects.
+My recommendation is to replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard) If I did it again, I would add navigation buttons and place the logo on every page for consistency, as I did in my later projects.
 
 ---
 
