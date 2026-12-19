@@ -80,7 +80,7 @@ Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions. Reduce 
 
 **Product Pitch with Generative AI in Adobe Express** · completed 11/16/2026
 
-Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions. Approve a six-week first phase to take Inside Sales to break-even.
+Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions. Approve a six-week cost review and testing phase to take Inside Sales to break-even and move towards positive contribution.
 - **Links:** [Pitch deck (PDF)](https://github.com/sanjanashahreen22/mis561-portfolio/blob/main/adobe/shahreen-product-pitch.pdf) · [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:26385dba-2a2b-5fc5-8da7-1e0554896694?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 - **Toughest objection:** "What does success look like, and what does the pilot risk?"
 - **How slide 6 answers it:** Break-even needs a cost-to-serve cut of about 11.7% ($16.8K ÷ $143.6K). The pilot covers 30% of Inside Sales accounts (about 108 of 359), with the rest as a comparison group, and weekly revenue and complaint tracking comes with a stop rule agreed up front.
