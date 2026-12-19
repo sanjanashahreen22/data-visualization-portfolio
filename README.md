@@ -25,7 +25,7 @@ I recommend reassessing service costs for Inside Sales, the highest-revenue tier
 ### Card Portfolio Review: Contactless Readiness
 **Question:** Which non-contactless cards belong in a single early-replacement batch, and what will it cost?
 
-My reocmmendation is to replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard) I would use calculated fields to color the replacement batch by card type, separating credit from debit.
+My reocmmendation is to replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520. [View interactive dashboard.](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard) If I did it again, I would use calculated fields to color the replacement batch by card type, separating credit from debit.
 
 ---
 
