@@ -11,6 +11,12 @@ I'm a Master's student in Business Analytics at the University of Arizona, with 
 
 ## Featured Work
 
+### Initial E-Commerce Profitability Analysis
+- **Question:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery?
+- **Recommendation:** Tables, which generates $200K in revenue at a negative profit margin.
+- **Link:** [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3)
+- **If I did it again:** I would spend more time making the explanatory dashboard look polished.
+
 ### Account Profitability and Service Tier Analysis
 - **Question:** Which service tier is hurting account profitability, and where should Southwest Office Solutions focus?
 - **Recommendation:** Reassess service costs for Inside Sales, the highest-revenue tier, which has a negative net contribution.
@@ -22,12 +28,6 @@ I'm a Master's student in Business Analytics at the University of Arizona, with 
 - **Recommendation:** Replace the 440 non-contactless cards that expire in April 2027 or later, at a cost of $3,520.
 - **Link:** [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/CardPortfolioReviewContactlessReadiness_17924793139620/ExploratoryDashboard)
 - **If I did it again:** I would use calculated fields to color the replacement batch by card type, separating credit from debit.
-
-### Initial E-Commerce Profitability Analysis
-- **Question:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery?
-- **Recommendation:** Tables, which generates $200K in revenue at a negative profit margin.
-- **Link:** [View the interactive dashboard](https://public.tableau.com/app/profile/sanjana.shahreen/viz/InitialE-CommerceProfitabilityAnalysis_17894549871460/ExploratoryDashboard#3)
-- **If I did it again:** I would spend more time making the explanatory dashboard look polished.
 
 ---
 
